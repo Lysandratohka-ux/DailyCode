@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "path": "."
+    },
+    {
+      "path": "../Projects/ECNUCalendar"
+    },
+    {
+      "path": "../Projects/MathSolver"
+    },
+    {
+      "path": "../LaTeX"
+    }
+  ],
+  "settings": {}
+}

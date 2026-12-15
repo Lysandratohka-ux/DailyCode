@@ -26,3 +26,7 @@ __pycache__/
 /Latex/**/*.blg
 /Latex/**/*.dmg
 aqtinstall.log
+
+# Machine-specific environment-variable configuration (SDKROOT, HOME, compiler paths)
+.vscode/settings.json
+.vscode/tasks.json

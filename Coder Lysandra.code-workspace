@@ -1,17 +1,11 @@
 {
   "folders": [
-    {
-      "path": "."
-    },
-    {
-      "path": "../Projects/ECNUCalendar"
-    },
-    {
-      "path": "../Projects/MathSolver"
-    },
-    {
-      "path": "../LaTeX"
-    }
+    { "name": "Daily Code", "path": "." },
+    { "name": "Algorithm", "path": "../Algorithm" },
+    { "name": "Projects", "path": "../Projects" },
+    { "name": "LaTeX", "path": "../LaTeX" }
   ],
-  "settings": {}
+  "settings": {
+    "files.exclude": { "practise.exe": true }
+  }
 }
